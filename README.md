@@ -2,15 +2,15 @@
 
 Bay Area angel investors, built for Spencer Brown. Private. Built by Instinct. No outreach from this repo.
 
-Day 1 (2026-12-03): **842 people**, in `bay-area-first-check-angels_2026-12-03_partNN.csv` (100 rows per part). Every row has a LinkedIn URL.
+Day 1 (2026-12-03): **808 people**, in `bay-area-first-check-angels_2026-12-03_partNN.csv` (100 rows per part). Every row has a LinkedIn URL.
 
 ## Honest read on "first check"
 Almost no angel publishes "I write first checks" on a page we can verify. So rows are tiered by evidence, and the tier is in the `segment` column:
 
 | segment | rows | meaning |
 |---|---|---|
-| A_first_check_signal | 86 | Bay Area, describes themselves as angel/solo GP/scout AND their own LinkedIn headline or About says first check, pre-seed, seed, inception or similar |
-| B_active_angel | 640 | Bay Area, describes themselves as an angel investor/investing on their own LinkedIn headline or About. First-check behavior not confirmed |
+| A_first_check_signal | 83 | Bay Area, describes themselves as angel/solo GP/scout AND their own LinkedIn headline or About says first check, pre-seed, seed, inception or similar |
+| B_active_angel | 609 | Bay Area, describes themselves as an angel investor/investing on their own LinkedIn headline or About. First-check behavior not confirmed |
 | C_angel_group_member | 116 | Member of Sand Hill Angels (early-stage angel group), LinkedIn linked from the group's own member page. Personal city and first-check behavior not confirmed |
 
 Fund partners, associates and VC staff are not included unless they also describe themselves as angels.
@@ -20,7 +20,7 @@ Fund partners, associates and VC staff are not included unless they also describ
 - `name`, `headline`, `location`: as printed on the person's own LinkedIn profile (segment A/B) or the Sand Hill Angels member page (C).
 - `first_check_evidence`: the snippet of the person's About text the tier is based on.
 - `linkedin`, `linkedin_source`: profile URL. `own_linkedin_profile_text` means the profile itself was the source and states the angel/location facts. For C it is the link on sandhillangels.com.
-- `email`, `email_tier`, `email_source_url`: only filled when the address is printed on the person's own LinkedIn About text (`verified_self_published`, source URL is that profile). No guessed or pattern emails, no people-search or aggregator emails. Most angels publish none, so the column is mostly blank by design.
+- `email`, `email_tier`, `email_source_url`: only filled when the address is printed on the person's own LinkedIn About text (`verified_self_published`, source URL is that profile). Org inboxes found on a profile are tagged `org_generic`. One address printed in a profile job entry is tagged `self_published_in_profile_experience_entry`. No guessed or pattern emails, no people-search or aggregator emails. Most angels publish none, so the column is mostly blank by design.
 - `phone`, `phone_tier`, `phone_source_url`: same rule. Direct cells are essentially never public. Blank means none published.
 - `source_url`: page the row came from.
 - `notes`: caveats.
@@ -32,3 +32,6 @@ By LinkedIn slug and normalized name within this list, and against SpencerBrown1
 - LinkedIn text came from search-index excerpts of the profiles, so About text is partial.
 - Location is what the person lists on LinkedIn.
 - Not every row is verified as currently investing.
+
+## QA repairs (Dec 3)
+Credentials, emoji, CJK and nickname glue stripped from names. One-letter-surname rows, the Bay Angels org profile and rows with LinkedIn slug/name conflicts or not-active investors were dropped.
