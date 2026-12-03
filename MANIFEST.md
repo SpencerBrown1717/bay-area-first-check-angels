@@ -14,3 +14,7 @@
 ## Open items
 - Emails and phones: very thin (published-only rule).
 - Segment B/C rows need first-check evidence from a second source for promotion to A.
+
+
+## Dec 3, 3:30 PM update
+Total rows 876 (808 prior + 68 Midas List 2026). Midas List members from non-Bay firms, and 7 with no confident LinkedIn match (Daniel Levine, Xi Cao, Luciana Lixandru, Martin Casado, Stephen Jurvetson, Kui Zhou, Christian Lawless had no clean match), were left out. Email rows are tiered per row; third_party_unverified rows are aggregator-sourced.
