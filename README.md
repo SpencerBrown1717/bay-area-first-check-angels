@@ -35,3 +35,13 @@ By LinkedIn slug and normalized name within this list, and against SpencerBrown1
 
 ## QA repairs (Dec 3)
 Credentials, emoji, CJK and nickname glue stripped from names. One-letter-surname rows, the Bay Angels org profile and rows with LinkedIn slug/name conflicts or not-active investors were dropped.
+
+## Enrichment columns (Dec 3, pass 1)
+All taken from the person's own LinkedIn profile text (search-index excerpts), so partial. Blank means not found, never guessed.
+- `current_role`: first current/most recent position listed.
+- `sectors_from_profile_text`: sectors whose keywords appear in the profile text. A keyword match, not a confirmed thesis.
+- `stages_mentioned`: pre-seed / seed / series A if the profile text names them.
+- `check_size_stated`: only when the profile states a dollar range next to words like check or invest.
+- `portfolio_self_described`: portfolio or "invested in" text as the person wrote it. Not independently checked.
+- `websites_on_profile`, `x_handle_on_profile`: non-LinkedIn links printed in the profile.
+- `email` additions this pass: `verified_own_site` = an address printed on the person's own website, where the page names them and the domain matches (source URL on the row). 9 rows added.
