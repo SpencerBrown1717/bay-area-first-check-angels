@@ -51,3 +51,9 @@ All taken from the person's own LinkedIn profile text (search-index excerpts), s
 - Email pass 2: searched each person's own site, profile-listed sites and the web. Kept an address only if its domain matches the person's firm/site as listed on their profile. People-search sites, free-mail addresses and role inboxes (info@, hello@, invest@) were rejected. New tiers: `verified_own_site` (page on the same domain names the person), `verified_firm_or_own_site` (firm page on the same domain), `third_party_unverified` (aggregator or press page, may be stale or pattern-based by that site; verify before use).
 - New segment `D_midas_list_2026` (67 rows): Bay Area investors on the Forbes Midas List 2026 (list mirror: https://superscout.co/rankings/forbes-midas-list/2026). These are institutional VCs, not first-check angels. Bay Area basis is in `notes` (LinkedIn text, or firm HQ for 9 where the profile text had no location).
 - `warm_intro_*` columns come from the warm-intro mapper and are preserved.
+
+
+## Update (Dec 4): QA labels
+- `retired_status` / `retired_status_note` (9 rows): headline says retired. `*_still_investing` = retired from a career but investing per headline or role. `retired_status_unclear_may_not_invest` = headline gives no sign of current investing. Rows are kept so nothing is lost; prune as needed.
+- Ming Yong email: tier set to `self_published_on_linkedin_unconfirmed`. Not found on any first-party page.
+- Phones (Peter Morris, Roshni Suresh): remain `self_published_on_linkedin_about_unconfirmed`.
