@@ -67,3 +67,6 @@ All taken from the person's own LinkedIn profile text (search-index excerpts), s
 - Segment E split (Dec 4): `E_solo_angel` vs `E_fund_investor`, set mechanically from the Signal headline (fund_investor if it names a partner/principal/associate/scout/VC/capital/ventures/fund/managing director role; otherwise solo_angel). Both are Signal-sourced and community-edited. Headline-based, so check borderline rows.
 
 - Dec 4 later pass: +53 Signal rows from the shared dump (angel-investors/nfx_shared/profiles_part001.jsonl, Bay Area in the profile header), deduped by name and LinkedIn slug against nfx_shared/dedupe lists for all 7 investor repos.
+
+
+- Dec 4 (1:40 PM) pass: +35 Signal rows (part15) from angel-investors/nfx_shared parts 002 and 003. 140 of 960 profiles had a Bay Area location, 104 were already in this repo or one of the 7 sibling dedupe lists (by name or LinkedIn slug), 1 had no LinkedIn URL. LinkedIn URL is the one printed on the Signal profile (not name-searched). Same E_solo_angel / E_fund_investor headline split. No emails (Signal shows none).
