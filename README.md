@@ -57,3 +57,9 @@ All taken from the person's own LinkedIn profile text (search-index excerpts), s
 - `retired_status` / `retired_status_note` (9 rows): headline says retired. `*_still_investing` = retired from a career but investing per headline or role. `retired_status_unclear_may_not_invest` = headline gives no sign of current investing. Rows are kept so nothing is lost; prune as needed.
 - Ming Yong email: tier set to `self_published_on_linkedin_unconfirmed`. Not found on any first-party page.
 - Phones (Peter Morris, Roshni Suresh): remain `self_published_on_linkedin_about_unconfirmed`.
+
+
+## Update (Dec 4): Signal NFX segment
+- New segment `E_signal_nfx_directory`: Bay Area investors from public Signal (signal.nfx.com) profile pages, `source_url` = the Signal profile. Pulled through the public search index of Signal profile pages (not a bulk crawl; Signal's robots.txt sets an 8 second crawl delay). Name, headline/fund, location and range come from the profile text; Signal is community-edited.
+- LinkedIn found by name + headline/fund match against Bay/California location. Deduped by LinkedIn slug and name against this repo and the angel-investors, usa-first-check-angels, early-investors-asia, early-investors-europe, early-investors-bay-area and lead-round-investors repos.
+- Signal shows no emails, so these rows have email tier `none`. Many are VC partners, scouts or associates, not solo angels; see `headline` and `first_check_evidence`.
