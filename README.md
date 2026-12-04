@@ -60,6 +60,8 @@ All taken from the person's own LinkedIn profile text (search-index excerpts), s
 
 
 ## Update (Dec 4): Signal NFX segment
-- New segment `E_signal_nfx_directory`: Bay Area investors from public Signal (signal.nfx.com) profile pages, `source_url` = the Signal profile. Pulled through the public search index of Signal profile pages (not a bulk crawl; Signal's robots.txt sets an 8 second crawl delay). Name, headline/fund, location and range come from the profile text; Signal is community-edited.
+- New segment `E_solo_angel` and `E_fund_investor` (was `E_signal_nfx_directory`): Bay Area investors from public Signal (signal.nfx.com) profile pages, `source_url` = the Signal profile. Pulled through the public search index of Signal profile pages (not a bulk crawl; Signal's robots.txt sets an 8 second crawl delay). Name, headline/fund, location and range come from the profile text; Signal is community-edited.
 - LinkedIn found by name + headline/fund match against Bay/California location. Deduped by LinkedIn slug and name against this repo and the angel-investors, usa-first-check-angels, early-investors-asia, early-investors-europe, early-investors-bay-area and lead-round-investors repos.
 - Signal shows no emails, so these rows have email tier `none`. Many are VC partners, scouts or associates, not solo angels; see `headline` and `first_check_evidence`.
+
+- Segment E split (Dec 4): `E_solo_angel` vs `E_fund_investor`, set mechanically from the Signal headline (fund_investor if it names a partner/principal/associate/scout/VC/capital/ventures/fund/managing director role; otherwise solo_angel). Both are Signal-sourced and community-edited. Headline-based, so check borderline rows.
