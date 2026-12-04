@@ -65,3 +65,5 @@ All taken from the person's own LinkedIn profile text (search-index excerpts), s
 - Signal shows no emails, so these rows have email tier `none`. Many are VC partners, scouts or associates, not solo angels; see `headline` and `first_check_evidence`.
 
 - Segment E split (Dec 4): `E_solo_angel` vs `E_fund_investor`, set mechanically from the Signal headline (fund_investor if it names a partner/principal/associate/scout/VC/capital/ventures/fund/managing director role; otherwise solo_angel). Both are Signal-sourced and community-edited. Headline-based, so check borderline rows.
+
+- Dec 4 later pass: +53 Signal rows from the shared dump (angel-investors/nfx_shared/profiles_part001.jsonl, Bay Area in the profile header), deduped by name and LinkedIn slug against nfx_shared/dedupe lists for all 7 investor repos.
