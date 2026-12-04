@@ -26,4 +26,4 @@ Only rows not already in `verify/bay_fc_verification.csv` are fetched, so a dail
   - 64 cite the superscout Midas list, which refuses automated fetches (403).
   - 94 others: page unreachable, name not on the page, or LinkedIn not linked from the page.
 - corrected: 0.
-- emails: 112 on the list. 43 are printed on their source page today, 29 are not, and 40 have source pages that could not be read. Of 23 marked own or firm site, 19 are printed there today. No domain lacks a mail server. No ZeroBounce run yet.
+- emails: 112 on the list. 43 are printed on their source page today, 29 are not, and 40 could not be checked (no readable source page). Of 23 marked own or firm site, 19 are printed there today. No domain lacks a mail server. No ZeroBounce run yet.
