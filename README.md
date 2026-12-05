@@ -73,3 +73,6 @@ All taken from the person's own LinkedIn profile text (search-index excerpts), s
 
 
 - Dec 4 (9:10 PM) pass: +322 Signal rows (part16) from angel-investors/nfx_shared parts 004-009 (2,880 profiles). 502 had a Bay Area location, 173 were already in this repo or the 7 sibling dedupe lists (name or LinkedIn slug), 7 had no LinkedIn URL on the Signal profile. LinkedIn URL is the one printed on the Signal profile. Split E_solo_angel 43 / E_fund_investor 279 by the same headline rule (many are VC staff, not solo angels). No emails (Signal shows none).
+
+
+- Dec 4 (9:15 PM) pass, public LinkedIn search-index route (part17): 180 queries (Bay cities x angel/first-check/pre-seed phrasings), 753 distinct profiles, filtered to Bay location, angel or early-stage-investor wording in the person's own headline/About, no fund-staff-only roles, deduped by name and LinkedIn slug against this repo and the 7 sibling lists. Segment A only when headline/About says first check, pre-seed, inception or day 0 along with investing; otherwise B. Excerpts are partial, first-check behavior is unconfirmed for B, no emails found on this route (tier none).
