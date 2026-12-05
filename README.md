@@ -70,3 +70,6 @@ All taken from the person's own LinkedIn profile text (search-index excerpts), s
 
 
 - Dec 4 (1:40 PM) pass: +35 Signal rows (part15) from angel-investors/nfx_shared parts 002 and 003. 140 of 960 profiles had a Bay Area location, 104 were already in this repo or one of the 7 sibling dedupe lists (by name or LinkedIn slug), 1 had no LinkedIn URL. LinkedIn URL is the one printed on the Signal profile (not name-searched). Same E_solo_angel / E_fund_investor headline split. No emails (Signal shows none).
+
+
+- Dec 4 (9:10 PM) pass: +322 Signal rows (part16) from angel-investors/nfx_shared parts 004-009 (2,880 profiles). 502 had a Bay Area location, 173 were already in this repo or the 7 sibling dedupe lists (name or LinkedIn slug), 7 had no LinkedIn URL on the Signal profile. LinkedIn URL is the one printed on the Signal profile. Split E_solo_angel 43 / E_fund_investor 279 by the same headline rule (many are VC staff, not solo angels). No emails (Signal shows none).
